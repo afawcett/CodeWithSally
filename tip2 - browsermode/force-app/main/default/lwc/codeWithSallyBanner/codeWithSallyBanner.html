@@ -1,0 +1,20 @@
+<template>
+    <template if:false={hasError}>
+        <div class="banner-container">
+            <div class="banner-content">
+                <h1 class="banner-title">{bannerText}</h1>
+                <p class="banner-subtitle">Welcome to the demo!</p>
+            </div>
+        </div>
+    </template>
+    <template if:true={hasError}>
+        <div class="error-banner-container">
+            <div class="error-banner-content">
+                <h2 class="error-banner-title">An Error Occurred</h2>
+                <p class="error-banner-message">Please contact your system administrator or developer for assistance.</p>
+            </div>
+        </div>
+    </template>
+</template>
+
+

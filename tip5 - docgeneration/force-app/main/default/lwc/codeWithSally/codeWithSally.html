@@ -1,0 +1,16 @@
+<template>
+    <lightning-quick-action-panel header="Code with Sally">
+        <p>Hello! Welcome to Code with Sally. This is a friendly message from your custom button.</p>
+
+        <div slot="footer">
+            <lightning-button variant="neutral" label="Cancel" onclick={handleCancel}></lightning-button>
+            <lightning-button
+                variant="brand"
+                label="Save"
+                class="slds-m-left_x-small"
+                onclick={handleSave}>
+            </lightning-button>
+        </div>
+    </lightning-quick-action-panel>
+</template>
+

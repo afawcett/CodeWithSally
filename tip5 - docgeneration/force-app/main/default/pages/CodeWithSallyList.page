@@ -1,0 +1,31 @@
+<apex:page standardController="Account" recordSetVar="accounts" showHeader="false" sidebar="false" standardStylesheets="false" lightningStylesheets="true">
+    <apex:form>
+        <apex:pageMessages />
+
+        <div style="padding: 24px;">
+            <h2>Hello! Welcome to Code with Sally.</h2>
+            <p>Below are the records you selected from the Account list view.</p>
+        </div>
+
+        <apex:pageBlock title="Selected Accounts" mode="edit">
+            <apex:pageBlockTable value="{!accounts}" var="acc">
+                <apex:column headerValue="Account Name">
+                    <apex:outputLink value="/{!acc.Id}" target="_blank">
+                        {!acc.Name}
+                    </apex:outputLink>
+                </apex:column>
+                <apex:column value="{!acc.AccountNumber}" headerValue="Account Number" />
+                <apex:column value="{!acc.Phone}" headerValue="Phone" />
+                <apex:column value="{!acc.Type}" headerValue="Type" />
+                <apex:column headerValue="Website">
+                    <apex:outputLink value="{!acc.Website}" rendered="{!NOT(ISBLANK(acc.Website))}" target="_blank">
+                        {!acc.Website}
+                    </apex:outputLink>
+                    <apex:outputText value="—" rendered="{!ISBLANK(acc.Website)}" />
+                </apex:column>
+            </apex:pageBlockTable>
+        </apex:pageBlock>
+
+    </apex:form>
+</apex:page>
+

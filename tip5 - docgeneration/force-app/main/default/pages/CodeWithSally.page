@@ -1,0 +1,7 @@
+<apex:page standardController="Account" showHeader="false" sidebar="false" standardStylesheets="false" lightningStylesheets="true">
+    <apex:form>
+        <apex:pageMessages />
+        <p style="padding: 20px; margin: 0;">Hello! Welcome to Code with Sally. This is a friendly message from your custom button.</p>
+    </apex:form>
+</apex:page>
+

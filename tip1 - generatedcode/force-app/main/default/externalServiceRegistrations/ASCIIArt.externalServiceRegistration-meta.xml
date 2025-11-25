@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExternalServiceRegistration xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>ASCIIArt</description>
+    <label>ASCIIArt</label>
+    <namedCredentialReference>ASCIIArt</namedCredentialReference>
+    <operations>
+        <active>true</active>
+        <name>postasciiart</name>
+    </operations>
+    <registrationProviderType>Custom</registrationProviderType>
+    <schema>{&quot;openapi&quot;:&quot;3.0.3&quot;,&quot;info&quot;:{&quot;title&quot;:&quot;ASCII Art Service&quot;,&quot;description&quot;:&quot;Convert plain text into ASCII art.&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;components&quot;:{&quot;schemas&quot;:{}},&quot;paths&quot;:{&quot;/asciiart&quot;:{&quot;post&quot;:{&quot;summary&quot;:&quot;Generate ASCII art&quot;,&quot;tags&quot;:[&quot;ascii&quot;],&quot;requestBody&quot;:{&quot;content&quot;:{&quot;application/json&quot;:{&quot;schema&quot;:{&quot;type&quot;:&quot;object&quot;,&quot;required&quot;:[&quot;message&quot;],&quot;properties&quot;:{&quot;message&quot;:{&quot;type&quot;:&quot;string&quot;,&quot;description&quot;:&quot;Text to convert&quot;}}}}},&quot;required&quot;:true},&quot;responses&quot;:{&quot;200&quot;:{&quot;description&quot;:&quot;Default Response&quot;,&quot;content&quot;:{&quot;application/json&quot;:{&quot;schema&quot;:{&quot;type&quot;:&quot;object&quot;,&quot;properties&quot;:{&quot;art&quot;:{&quot;type&quot;:&quot;string&quot;}}}}}},&quot;400&quot;:{&quot;description&quot;:&quot;Default Response&quot;,&quot;content&quot;:{&quot;application/json&quot;:{&quot;schema&quot;:{&quot;type&quot;:&quot;object&quot;,&quot;properties&quot;:{&quot;error&quot;:{&quot;type&quot;:&quot;string&quot;}}}}}}}}}},&quot;servers&quot;:[{&quot;url&quot;:&quot;http://localhost:3000&quot;,&quot;description&quot;:&quot;Local server&quot;}]}</schema>
+    <schemaAbsoluteUrl>https://createasciiart.herokuapp.com/docs/json</schemaAbsoluteUrl>
+    <schemaType>OpenApi3</schemaType>
+    <serviceBinding>{&quot;host&quot;:&quot;localhost&quot;,&quot;basePath&quot;:&quot;&quot;,&quot;allowedSchemes&quot;:[&quot;HTTP&quot;],&quot;requestMediaTypes&quot;:[],&quot;responseMediaTypes&quot;:[],&quot;compatibleMediaTypes&quot;:{},&quot;extensions&quot;:{}}</serviceBinding>
+    <status>Complete</status>
+    <systemVersion>8</systemVersion>
+</ExternalServiceRegistration>
